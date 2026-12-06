@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shop phones, laptops, perfumes, household essentials and gardening supplies at Field & Found.">
+<title>Field & Found | The everyday department store</title>
+<link rel="stylesheet" href="shop.css">
+<script type="module" src="shop.js"></script>
+<script type="module" src="practice-chat.js"></script>
+</head>
+<body>
+<div class="top">THE EVERYDAY DEPARTMENT STORE</div>
+<header>
+  <a class="brand" href="./">Field<span>&</span>Found<span>.</span></a>
+  <form id="search" role="search"><input id="query" type="search" aria-label="Search products" placeholder="Search the store"><button aria-label="Submit search">Search</button></form>
+  <div class="header-actions"><a href="#practice-chat">Chat</a><a href="/account">Account</a><button id="bag" class="bag">Bag <span id="count">0</span></button></div>
+</header>
+<nav id="nav" aria-label="Departments"></nav>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><p class="eyebrow">FIELD &amp; FOUND</p><h1>Good things<br>for everyday.</h1><p>From the tech you carry to the garden you grow. Find your everyday favourites in one place.</p><a class="primary" href="#catalog">Shop all products</a></div>
+    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Sunlit living room with plants and natural wood furniture" fetchpriority="high">
+  </section>
+  <section class="departments" aria-labelledby="department-title"><h2 id="department-title">Shop by department</h2><div id="departments"></div></section>
+  <section id="catalog" aria-labelledby="catalog-title">
+    <div class="catalog-head"><div><p class="eyebrow">THE COLLECTION</p><h2 id="catalog-title">Shop all products</h2><p id="result-count" role="status"></p></div><label>Sort by <select id="sort"><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="name">Name, A–Z</option></select></label></div>
+    <div id="phone-filters" class="phone-filters" role="group" aria-label="Phone subcategories" hidden></div>
+    <div id="products"></div>
+  </section>
+  <details id="practice-chat" class="practice-chat">
+    <summary>Ask Field &amp; Found</summary>
+    <p id="practice-status" role="status"></p>
+    <a id="practice-sign-in" href="/sign-in" hidden>Sign in to chat</a>
+    <div id="practice-prompts" class="practice-prompts" role="group" aria-label="Suggested questions"></div>
+    <div id="practice-messages" class="practice-messages" role="log" aria-label="Conversation"></div>
+    <form id="practice-form" hidden>
+      <label for="practice-question">Your question</label>
+      <div><input id="practice-question" maxlength="160" required><button class="primary">Ask</button></div>
+    </form>
+  </details>
+</main>
+<footer><a class="brand" href="./">Field<span>&</span>Found<span>.</span></a><p>Phones · Laptops · Perfumes · Household · Gardening</p><p>Demo storefront</p></footer>
+<dialog id="panel" aria-labelledby="panel-title"><div class="dialog-head"><h2 id="panel-title"></h2><form method="dialog"><button aria-label="Close dialog">✕</button></form></div><div id="panel-body"></div></dialog>
+<div id="notice" role="status"></div>
+</body>
+</html>
