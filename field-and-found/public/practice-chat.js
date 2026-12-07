@@ -94,6 +94,18 @@ async function ask(question) {
     }
   } catch {
     addMessage('Field & Found', 'The question could not be checked. Please try again.');
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.textContent = 'Retry';
+    retry.addEventListener('click', async () => {
+      retry.disabled = true;
+      try {
+        await ask(question);
+      } finally {
+        retry.remove();
+      }
+    }, { once: true });
+    messages.lastElementChild.append(' ', retry);
   }
 }
 

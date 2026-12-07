@@ -1,1 +1,1 @@
-{"name":"field-and-found-session-07","private":true,"type":"module","dependencies":{"@langchain/core":"1.5.2","@langchain/langgraph":"1.7.7","esbuild":"0.28.2"}}
+{"name":"field-and-found-session-07","private":true,"type":"module","dependencies":{"@langchain/core":"1.5.2","@langchain/langgraph":"1.7.7","esbuild":"0.28.2"},"devDependencies":{"@cucumber/cucumber":"12.9.0","playwright":"1.62.1"},"scripts":{"test:chat":"node build.mjs && cucumber-js --import features/steps/chat.mjs features/chat.feature"}}
